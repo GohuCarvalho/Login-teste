@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+.classh2{
+        font-style: normal;
+        color: red;
+        position: absolute;
+        right: 40px;
+    }
+
+    #idh2{
+        color: blue;
+        position: absolute;
+    }
+
+    h2 {
+        color: green;
+    }
+
+    .classdiv {
+        width: 100px;
+        height: 100px;
+        border-radius: 10px 30px 50px 90px;
+        border-width: 2px;
+        border-color: black;
+        border-style: solid;
+        position: absolute;
+    }
+
+    #iddivverde {
+        background-color: green;
+        margin-bottom: 10px;
+    }
+
+    #iddivvermelho {
+        background-color: red;
+        border-radius: 10px;
+        border: 10px yellow solid;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        margin-right: 20px;
+        margin-left: 10px;
+        margin: 15px 30px 50px 90px;
+        padding: 50px;
+        padding: 40px 40px 50px 50px;        
+    }
+    button {
+        background-color: red;
+        width: 100px;
+        height: 100px;
+        border-radius: 100px;
+        position: fixed;
+    }
